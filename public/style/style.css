@@ -1,0 +1,757 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap');
+
+@font-face {
+    font-family: Cygre ExtraBold;
+    src: url("fonts/cyrge-extrabol.woff2") format('woff2'),
+         url("fonts/cyrge-extrabol.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Cygre Book;
+    src: url("fonts/cyrge-book.woff2") format('woff2'),
+         url("fonts/cyrge-book.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --bg-main: #151515;
+    --bg-surface: #1b1b1b;
+    --bg-card: #3c3c3c8f;
+    --bg-input: #494949;
+    --accent-red: #6b1d28;
+    --accent-red-hover: #8a2634;
+    --text-main: #f3f4f6;
+    --text-muted: #b0b7c3;
+    --star-yellow: #facc15;
+}
+
+body {
+    padding-top: 76px;
+    background-color: var(--bg-main) !important;
+    color: var(--text-main);
+    font-family: 'Inter', 'Cygre Book', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/*шапка*/
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999 !important;
+    background-color: #07080a !important;
+}
+
+.navbar {
+    background-color: transparent !important;
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    color: var(--text-main) !important;
+    font-size: 18px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Cygre ExtraBold', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand img {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid var(--text-main);
+}
+
+.navbar-nav {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Cygre ExtraBold', sans-serif;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-muted) !important;
+    transition: color 0.25s ease;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--text-main) !important;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+    align-items: center;
+}
+
+.btn-auth {
+    padding: 7px 20px;
+    border-radius: 50px;
+    font-family: 'Cygre ExtraBold', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.btn-login {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--text-main);
+}
+
+.btn-login:hover {
+    background-color: var(--text-main);
+    color: #0b0c10;
+}
+
+.btn-register {
+    background-color: var(--accent-red);
+    color: var(--text-main);
+    border: 1px solid var(--accent-red);
+}
+
+.btn-register:hover {
+    background-color: var(--accent-red-hover);
+    border-color: var(--accent-red-hover);
+    color: var(--text-main);
+}
+
+/*модальные окна*/
+.modal-content {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: none;
+    border-radius: 18px;
+}
+
+.modal-header {
+    padding: 20px 25px 12px 25px;
+}
+
+.modal-title {
+    color: var(--text-main);
+    font-family: 'Montserrat', 'Cygre ExtraBold', sans-serif;
+    font-size: 22px;
+}
+
+.form-label-modal {
+    color: #e5e7eb;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.form-control-modal {
+    background-color: var(--bg-input);
+    border: none;
+    color: var(--text-main);
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.form-control-modal::placeholder {
+    color: #9ca3af;
+}
+
+.form-control-modal:focus {
+    background-color: var(--bg-input);
+    color: var(--text-main);
+    box-shadow: 0 0 0 0.15rem rgba(243, 244, 246, 0.25);
+}
+
+/*преимущества*/
+.advantages {
+    background-image: url('https://sun9-14.userapi.com/s/v1/ig2/Yt9vBrmemp6S3f91_SLObWKnuX7VuIKbzkqJT2WOl1tV1sT8-RVGYATjWihqCTRmeu7ZBjKoN3ZHCTj0LLU-KWkb.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&u=PrGFAYFw0N6peDquLCH5BH-LgbVw4s0fXpHf7piK6XA&cs=1080x0');
+    background-position: center;
+    background-size: cover;
+    min-height: 820px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 80px 20px;
+}
+
+.advantages::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 12, 16, 0.84);
+}
+
+.advantages_title h1 {
+    font-family: 'Cygre ExtraBold', 'Cygre ExtraBold', sans-serif;
+    font-size: 54px;
+    font-weight: 800;
+    margin-bottom: 50px;
+    color: var(--text-main);
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+.feature {
+    background-color: var(--bg-card);
+    border: none;
+    border-radius: 18px;
+    padding: 28px 24px;
+    margin-bottom: 24px;
+}
+
+.feature h3 {
+    font-family: 'Montserrat', 'Cygre ExtraBold', sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--text-main);
+    letter-spacing: 0.5px;
+}
+
+.feature p {
+    font-family: 'Cygre Book', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.advantages_title, .advantages-content {
+    z-index: 1;
+}
+
+/*услуги*/
+.services {
+    padding: 80px 20px;
+    background-color: var(--bg-surface);
+    min-height: auto;
+}
+
+.services_title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.services_title h1 {
+    color: var(--text-main);
+    font-size: 52px;
+    font-weight: 800;
+    font-family: 'Cygre ExtraBold', sans-serif;
+}
+
+.row .col {
+    width: 360px;
+    max-width: 360px;
+    min-width: 320px;
+    margin: 15px auto;
+    display: flex;
+}
+
+.card {
+    height: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-card) !important;
+    border: none !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+}
+
+.card-img-top {
+    max-width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 24px;
+    flex: 1;
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Cygre ExtraBold', sans-serif;
+    color: var(--text-main) !important;
+    margin-bottom: 12px;
+}
+
+.card-text {
+    font-size: 15px;
+    color: var(--text-muted) !important;
+}
+
+.card-text p {
+    font-family: 'CyrgeBook', sans-serif;
+}
+
+.card-price {
+    font-size: 28px;
+    font-weight: 800;
+    font-family: 'Cygre ExtraBold', sans-serif;
+    color: var(--text-main);
+    margin: 16px 0;
+}
+
+.btn-outline-dark,
+.btn-outline-light {
+    background-color: var(--accent-red) !important;
+    color: var(--text-main) !important;
+    border-radius: 12px;
+    padding: 10px 24px;
+    font-weight: 600;
+    font-family: 'Cygre ExtraBold', sans-serif;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.btn-outline-dark:hover,
+.btn-outline-light:hover {
+    background-color: var(--text-main) !important;
+    color: #0b0c10 !important;
+    border-color: var(--text-main) !important;
+}
+
+.btn-primary {
+    background-color: var(--accent-red) !important;
+    border: 1px solid var(--accent-red) !important;
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-main) !important;
+    width: 100%;
+    transition: background-color 0.25s ease, border-color 0.25s ease;
+    font-family: 'Cygre ExtraBold', sans-serif;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-red-hover) !important;
+    border-color: var(--accent-red-hover) !important;
+    color: var(--text-main) !important;
+}
+
+.show-page-btn {
+    width: auto !important;
+    padding: 10px 30px !important;
+}
+
+/*форма*/
+.application {
+    background-image: url('https://lh3.googleusercontent.com/49s0vqVEx2jm6dzEGclbh_EHGQ0j64pF1EA0sovrHiM-jIccqDEB_lxyXJzL03VYViDCi2s3t-r4M9FiKxMt4DLg89xEQHTTWebTNw=w1500-h1000-l95-e31');
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    padding: 80px 20px;
+}
+
+.application::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 12, 16, 0.88);
+}
+
+.application_title {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.application_title h1 {
+    color: var(--text-main);
+    font-size: 52px;
+    font-weight: 800;
+    font-family: 'Cygre ExtraBold', sans-serif;
+    margin-bottom: 40px;
+}
+
+.application form {
+    padding: 35px;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    display: block;
+    background-color: var(--bg-surface);
+    border: none;
+    border-radius: 22px;
+    height: auto;
+}
+
+.form-label {
+    color: #e5e7eb !important;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Cygre Book', sans-serif;
+}
+
+.form-check-label {
+    color: #e5e7eb !important;
+    font-size: 15px;
+    font-family: 'Cygre Book', sans-serif;
+}
+
+.application .form-control,
+.application .form-select {
+    background-color: var(--bg-input) !important;
+    border: none !important;
+    color: #ffffff !important;
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 15px;
+    font-family: 'Cygre Book', sans-serif;
+}
+
+.application .form-control::placeholder {
+    color: #9ca3af !important;
+}
+
+/*карусель*/
+.review {
+    background-color: var( --accent-red);
+    min-height: 440px;
+    padding: 80px 20px;
+}
+
+.review_title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.review_title h1 {
+    color: var(--text-main);
+    font-size: 52px;
+    font-weight: 800;
+    font-family: 'Montserrat', 'Cygre ExtraBold', sans-serif;
+}
+
+.profpic {
+    margin: 0 auto;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: none;
+}
+
+#review .carousel-inner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+#review .carousel-item {
+    display: none;
+    position: relative;
+    float: left;
+    width: 100%;
+    margin-right: -100%;
+    backface-visibility: hidden;
+    transition: transform 0.6s ease-in-out;
+    padding: 20px 15px 45px;
+}
+
+#review .carousel-item.active,
+#review .carousel-item-next,
+#review .carousel-item-prev {
+    display: block !important;
+}
+
+#review .carousel-caption {
+    position: static !important;
+    display: block !important;
+    max-width: 680px;
+    margin: 20px auto 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.carousel-caption h5 {
+    color: var(--text-main);
+    font-size: 20px;
+    font-family: 'Cygre ExtraBold', sans-serif;
+}
+
+.carousel-caption h5:nth-child(2) {
+    color: var(--star-yellow);
+    letter-spacing: 3px;
+}
+
+.carousel-caption p {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.6;
+    font-family: 'Cygre Book', sans-serif;
+}
+
+/*кнопки*/
+.topNubex {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--text-main);
+    border-radius: 50%;
+    padding: 6px;
+    z-index: 1000;
+    transition: background-color 0.25s ease;
+}
+
+.topNubex:hover {
+    background-color: #2d3244;
+}
+
+.topNubex img {
+    width: 44px;
+    height: 44px;
+    filter: invert(1);
+}
+
+.btn-primary2 {
+    position: fixed;
+    right: 24px;
+    bottom: 98px;
+    z-index: 1000;
+    background: transparent;
+    border: none;
+}
+
+.btn-primary2 img {
+    width: 56px;
+    height: 56px;
+    background-color: var(--accent-red);
+    border: 1px solid var(--text-main);
+    padding: 12px;
+    border-radius: 50%;
+    transition: background-color 0.25s ease;
+}
+
+.btn-primary2:hover img {
+    background-color: var(--accent-red-hover);
+}
+
+/* Контакты */
+.contacts {
+    background-color: var(--bg-main);
+    padding: 80px 40px;
+}
+
+.contacts_title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.contacts_title h1 {
+    color: var(--text-main);
+    font-size: 52px;
+    font-weight: 800;
+    font-family: 'Cygre ExtraBold', sans-serif;
+}
+
+.contacts-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.contacts-content {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-item {
+    margin-bottom: 18px;
+    padding: 18px 22px;
+    background-color: var(--bg-surface);
+    border: none;
+    border-radius: 16px;
+    text-align: left;
+}
+
+.contact-label {
+    margin-bottom: 4px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    font-weight: 700;
+}
+
+.contact-value {
+    font-size: 20px;
+    color: var(--text-main);
+    font-weight: 500;
+    font-family: 'Cygre Book', sans-serif;
+}
+
+.social-images {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.social-images img {
+    width: 34px;
+    height: 34px;
+    background-color: var(--text-main);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.social-images a {
+    font-size: 18px;
+    color: var(--text-main);
+    text-decoration: none;
+    transition: color 0.25s ease;
+    font-family: 'Cygre Book', sans-serif;
+}
+
+.social-images a:hover {
+    color: var(--text-muted);
+}
+
+.map-section {
+    flex: 1;
+    min-width: 300px;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 440px;
+}
+
+.map-placeholder iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    border: none;
+}
+
+/*футер*/
+.footer {
+    background-color: #07080a;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-section {
+    text-align: center;
+}
+
+.footer-section p {
+    margin: 4px 0;
+    font-size: 15px;
+    color: var(--text-muted);
+    font-family: 'Cygre ExtraBold', sans-serif;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-social a {
+    font-size: 16px;
+    color: var(--text-main);
+    text-decoration: none;
+    transition: color 0.25s ease;
+    font-family: 'Cygre Book', sans-serif;
+}
+
+.footer-social a:hover {
+    color: var(--text-muted);
+}
+
+.footer-social img {
+    width: 32px;
+    height: 32px;
+    background-color: var(--text-main);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+@media (min-width: 1200px) {
+    .container-fluid {
+        max-width: 1260px;
+        margin: 0 auto;
+    }
+
+    .services .row {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .advantages-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .feature {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        padding-top: 64px;
+    }
+
+    .advantages_title h1,
+    .services_title h1,
+    .application_title h1,
+    .review_title h1,
+    .contacts_title h1 {
+        font-size: 30px;
+    }
+
+    .row .col {
+        width: 100%;
+        max-width: 100%;
+        min-width: auto;
+    }
+
+    .application form {
+        padding: 20px 16px;
+    }
+
+    .contacts {
+        padding: 40px 16px;
+    }
+
+    .map-placeholder {
+        height: 280px;
+    }
+}
